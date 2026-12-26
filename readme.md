@@ -4,7 +4,7 @@
 > 如果你正在使用 **Windows 微信 PC 4.x**，欢迎试试我重构开发的新项目 **[ChatFolio（语册）](https://github.com/shixiaogaoya/ChatFolio)**（Tauri v2 + Rust，MPL-2.0，核心层零联网、源目录严格只读）：
 > - 支持微信 PC 4.x 解密与增量同步、离线浏览与中文全文检索
 > - 内置纯离线多年度报告，支持导出分片 HTML / Word (DOCX) / CSV / XLSX / Markdown / JSON
-> - 使用中遇到问题或有功能建议，欢迎前往 **[ChatFolio Issues](https://github.com/shixiaogaoya/ChatFolio/issues)** 反馈；也欢迎查阅 **[贡献指南](https://github.com/shixiaogaoya/ChatFolio/blob/main/CONTRIBUTING.md)** 提交 PR 一起完善
+> - 使用中遇到问题或有功能建议，欢迎前往 **[ChatFolio Issues](https://github.com/shixiaogaoya/ChatFolio/issues)** 反馈；也欢迎查阅 **[贡献指南](https://github.com/shixiaogaoya/ChatFolio/blob/main/.github/CONTRIBUTING.md)** 提交 PR 一起完善
 > - 👉 **[前往 ChatFolio 项目主页](https://github.com/shixiaogaoya/ChatFolio)** ｜ **[下载最新 Windows 安装包](https://github.com/shixiaogaoya/ChatFolio/releases/latest)**
 
 ---
